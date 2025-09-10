@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">isomatovHS_PR-31_01</string>
+    <string name="reg">Регистрация</string>
+    <string name="passwordd">Пароль</string>
+    <string name="log">Логин</string>
+    <string name="signIn">ВОЙТИ</string>
+    <string name="LandP">Введите ваш логин и пароль</string>
+    <string name="GoBack">на главное меню</string>
+    <string name="thirty">от 30 000</string>
+    <string name="hundread">до 100 000</string>
+    <string name="HowMuchDoYouNeed">Сколько вам нужно?</string>
+    <string name="months">введите срок кредита</string>
+    <string name="calculat">Рассчитать</string>
+    <string name="monthly">Ежемесячный платеж</string>
+    <string name="zero">0руб</string>
+    <string name="time">срок кредита</string>
+    <string name="summ">Сумма кредита</string>
+    <string name="creditCalc">Кредитный калькулятор</string>
+
+</resources>
